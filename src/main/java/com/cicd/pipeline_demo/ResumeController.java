@@ -1,4 +1,4 @@
-package com.cicd.pipelinedemo;
+package com.cicd.pipeline_demo;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
